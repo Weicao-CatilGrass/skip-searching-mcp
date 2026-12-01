@@ -1,0 +1,11 @@
+__*
+nul
+*.tmp
+*.temp
+*~
+*.bak
+*.swp
+*.swo
+*.log
+.DS_Store
+/target/

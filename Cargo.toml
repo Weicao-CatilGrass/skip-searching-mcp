@@ -1,0 +1,45 @@
+[package]
+name = "skip-mcp"
+version = "0.1.0"
+edition = "2024"
+description = "An Everything-like, persistent file search MCP for AI agents"
+homepage = "https://github.com/Weicao-CatilGrass/skip-searching-mcp"
+authors = ["Weicao-CatilGrass <1992414357@qq.com>"]
+
+[[bin]]
+name = "skip-mcp"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+arg-picker = "0.4"
+axum = { version = "0.8", default-features = false, features = [
+    "http1",
+    "tokio",
+] }
+globset = "0.4"
+ignore = "0.4"
+notify = "6"
+regex = "1"
+indicatif = "0.18"
+rmcp = { version = "3.12", default-features = false, features = [
+    "macros",
+    "server",
+    "transport-streamable-http-server",
+] }
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = [
+    "fs",
+    "io-util",
+    "macros",
+    "net",
+    "rt",
+    "signal",
+    "sync",
+    "time",
+] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
