@@ -1,5 +1,8 @@
 # Skip: Search MCP
 
+> [!WARNING]
+> This project is archived and continued in RinAgent: https://github.com/catilgrass/rin-agent
+
 > "I give up, I asked you to search, not to scan my whole disk!"
 
 ## Introduction
